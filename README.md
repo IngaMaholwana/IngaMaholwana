@@ -1,16 +1,41 @@
-- 👋 Hi, I’m Inga Maholwana
-- 👀 I’m interested in learning to play the piano and mountain biking 
-- 📫 How to reach me ingamaholwana@gmail.com | https://www.linkedin.com/in/inga-maholwana/
-- 👨🏾‍🎨 I'm a part time UI/UX design for webapps and mobile applications I build from scratch https://www.figma.com/@inga45
-- 🧠 find my writings on https://medium.com/@ingamaholwana
-- ⚡ Fun fact The moon reflects the sun basically natures mirror and light source when far from light pollution
--  my website link https://ingamaholwana.github.io/PORTFOLIOWEBSITE/
--  https://ingamaholwana.github.io/portfolio/
-  
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Hey,%20I'm%20Inga!&fontSize=48&fontAlignY=35&animation=fadeIn" alt="Colorful animated wave saying Hey, I'm Inga!" />
 
+  <img src="assets/inga-sprite.gif" width="200" alt="Animated pixel-art sprite of Inga smiling and giving a LinkedIn-style Nice thumbs up" />
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<!---
-IngaMaholwana/IngaMaholwana is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&duration=3000&pause=900&color=F76C6C&center=true&vCenter=true&width=600&lines=Welcome+to+the+Maholwana+show!;I+design+web+and+mobile+experiences;Come+say+hi+and+explore+my+work!" alt="Animated introduction" />
+</div>
+
+---
+
+## 👋 Hello, world!
+
+Hi! I’d like to welcome you to the **Maholwana show** 🎭  
+It’s a day of life—and my life, of course. Thanks for stopping by!
+
+## 🎨 What I do
+
+I create **UI/UX designs for web apps and mobile applications**, building experiences from scratch.
+
+✨ [Explore my designs on Figma](https://www.figma.com/@inga45)
+
+## 🧠 Published articles
+
+Find my writing on Medium:
+
+📚 [Read my articles](https://medium.com/@ingamaholwana)
+
+## 🌙 A little fun fact
+
+The Moon reflects sunlight—nature’s mirror and a lovely light source when you’re far from light pollution. ✨
+
+## 🌐 Find me around the web
+
+- 🚀 [My website](https://ingamaholwana.github.io/PORTFOLIOWEBSITE/)
+- 💛 [My old-but-still-loved portfolio](https://ingamaholwana.github.io/portfolio/)
+- 🎨 [My Figma designs](https://www.figma.com/@inga45)
+- 📝 [My Medium articles](https://medium.com/@ingamaholwana)
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&animation=fadeIn" alt="Colorful animated wave footer" />
+</div>
